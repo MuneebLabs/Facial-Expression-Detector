@@ -52,9 +52,6 @@ if not camera.isOpened():
 
 # ================= SMILE DETECTOR =================
 
-# The smile XML file is optional.
-# The program will continue if it is missing.
-
 smile_path = os.path.join(
     cv2.data.haarcascades,
     "haarcascade_smile.xml"
