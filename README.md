@@ -52,4 +52,4 @@ The detected expressions are AI-generated estimates based on visible facial patt
 
 ## Author
 
-Developed as a Python and Computer Vision project.
+Developed by Muneeb as a Python and Computer Vision project.
